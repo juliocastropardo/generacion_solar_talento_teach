@@ -1,0 +1,44 @@
+"Entregables del Proyecto (Subir* en la plataforma de TalentoTech de forma individual):
+
+1. Presentación donde se incluya:
+- Equipo
+- Problema a resolver
+- Contexto
+- Solución (proceso de desarrollo de la solución y modelo seleccionado)
+- Pasos a seguir (continuación del proyecto)
+
+2. Notebook
+
+3. Despliegue del Modelo (local o en la nube): Página web local o en la nube con el proyecto funcional o modelo interactivo. Ej:
+https://www.gradio.app/
+https://streamlit.io/
+
+4. Opcional: Página de GitHub.com con el proyecto
+
+* Subir en la carpeta de ""PROYECTO FINAL DE INTELIGENCIA ARTIFICIAL NIVEL EXPLORADOR"""			
+
+*************************************************************************************************
+
+Nombre del Proyecto: Predicción de generación de energia solar fotovoltaica generada en un periodo de tiempo a partir de variables climáticas
+
+Descripción Breve del Proyecto (Contexto): Proyecto orientado a la prediccion de energía eléctrica generada en un periodo (hora/día) desde un sistema fotovoltaico. Esta predicción sirve para la planificación energética, dimensionamiento de baterías y mejora del despacho de energía renovable. 
+
+Problema a Resolver: Predecir con precisión la energía eléctrica (kW o kWh) que producirá un sistema fotovoltaico en un intervalo de tiempo (por ejemplo, cada 15 minutos o cada hora) usando datos meteorológicos y de planta. Optimizar el uso de baterías, reducir desperdicio, mejorar integración a la red y aumentar la rentabilidad de instalaciones solares.
+
+Variables Independientes (X): Estas son las variables o Datos de Entrada que serán ingresados en el modelo: irradiación solar (GHI), irradiación directa (DNI), irradiación difusa (DIF), temperatura ambiente, velocidad del viento, humedad relativa, cobertura nubosa, hora del día, día del año, inclinación del panel (tilt), orientación del panel (azimuth), capacidad instalada (kWp), temperatura del módulo, eficiencia del sistema
+
+Variable Dependiente (Y): Esta es la Variable Objetivo o la respuesta que esperan recibir del modelo entrenado: Energía generada (kW o kWh)
+
+DataSet(s) - Enlace: https://www.kaggle.com/datasets/anikannal/solar-power-generation-data
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
